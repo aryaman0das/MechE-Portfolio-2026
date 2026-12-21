@@ -317,3 +317,20 @@ button:focus-visible {
   .spec-table th { border-bottom: none; }
   .spec-table td { border-top: none; }
 }
+
+/* ---------- updated portfolio content ---------- */
+.project > p { text-wrap: pretty; }
+.project__title { line-height: 1.4; }
+
+@media (max-width: 640px) {
+  .page { padding-left: 22px; padding-right: 22px; }
+  .doc-section p { font-size: 0.9rem; }
+  .spec-table { font-size: 0.8rem; }
+}
+
+@media print {
+  body { background: white; padding: 0; }
+  .page { max-width: none; box-shadow: none; padding: 0.35in; }
+  .doc-figure img { break-inside: avoid; }
+  .project, .doc-section { break-inside: avoid-page; }
+}
